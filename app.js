@@ -34,10 +34,8 @@ function addCustomer(){
         custAddress: CustomerAddress
     };
 
-    saveCustomerLocalDb(Customer);
-
-    // alert("Customer Added Successfully!");
-
+    let customers=JSON.parse(localStorage.getItem("CustomerList"))||[];
+    
     document.getElementById("customerId").value ="";
     document.getElementById("customerName").value="";
     document.getElementById("customerAge").value="";
