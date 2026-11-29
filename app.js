@@ -36,6 +36,9 @@ function addCustomer(){
 
     let customers=JSON.parse(localStorage.getItem("CustomerList"))||[];
     
+    customers.push(Customer);
+    localStorage.setItem("CustomerList",JSON.stringify(customers));
+    displayCustomers();
     document.getElementById("customerId").value ="";
     document.getElementById("customerName").value="";
     document.getElementById("customerAge").value="";
