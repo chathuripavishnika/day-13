@@ -4,3 +4,15 @@
     width: 300px;
     height: 80px;
 }
+
+.tb {
+    border: 10px solid darkblue;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+.tb th, .tb td {
+    border: 3px solid black;
+    padding: 10px;
+    text-align: center;
+}
